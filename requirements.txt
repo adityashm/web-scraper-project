@@ -1,0 +1,7 @@
+beautifulsoup4==4.12.2
+requests==2.31.0
+sqlite3-python==1.0.0
+python-dotenv==1.0.0
+schedule==1.2.0
+lxml==4.9.3
+pandas==2.1.4
